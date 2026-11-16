@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cutwise Rebar Privacy Policy / プライバシーポリシー</title>
+<style>
+  :root { --ink:#1c2530; --accent:#14467a; --line:#d4e0ec; --soft:#5a6b7c; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI","Meiryo","Yu Gothic UI",system-ui,sans-serif;
+    color: var(--ink); line-height: 1.75; margin: 0;
+    background: #f4f8fc;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 28px 20px 60px; }
+  header { background: var(--accent); color: #fff; padding: 26px 20px; }
+  header .inner { max-width: 860px; margin: 0 auto; }
+  header h1 { margin: 0; font-size: 20pt; }
+  header .sub { margin-top: 6px; color: #c8dcf0; font-size: 10.5pt; }
+  h2 {
+    font-size: 14pt; color: var(--accent); margin: 34px 0 10px;
+    border-bottom: 2px solid var(--line); padding-bottom: 6px;
+  }
+  h3 { font-size: 11.5pt; color: var(--accent); margin: 20px 0 6px; }
+  p, li { font-size: 10.5pt; }
+  ul { padding-left: 1.3em; }
+  code {
+    background: #e9eff6; padding: 1px 6px; border-radius: 3px;
+    font-family: Consolas, monospace; font-size: 10pt; overflow-wrap: anywhere;
+  }
+  .card {
+    background: #fff; border: 1px solid var(--line); border-radius: 8px;
+    padding: 4px 24px 22px; margin-top: 22px;
+  }
+  .note {
+    background: #eaf7ee; border: 1px solid #8cc89e; border-radius: 6px;
+    padding: 10px 14px; margin: 14px 0; font-size: 10.5pt;
+  }
+  footer { color: var(--soft); font-size: 9.5pt; margin-top: 34px; text-align: center; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <h1>Cutwise Rebar &mdash; プライバシーポリシー / Privacy Policy</h1>
+    <div class="sub">最終更新 / Last updated: 2026-11-14</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+<div class="card" lang="ja">
+<h2>日本語</h2>
+
+<h3>はじめに</h3>
+<p>Cutwise Rebar（以下「本アプリ」）は、G-Works が提供する Windows デスクトップ アプリケーションです。
+本ポリシーは、本アプリが利用者の情報をどのように扱うかを説明します。</p>
+<div class="note">
+本アプリ自身はインターネット通信を行いません。
+利用者の情報を収集・送信することはなく、自前のサーバーへ接続することもありません
+（Microsoft Store のライセンスの確認と、利用者が選んだときだけ開く Store のページ・製品サイトについては 4. を参照）。
+</div>
+
+<h3>1. 収集する情報</h3>
+<p>本アプリは個人情報を収集しません。次のいずれも行いません。</p>
+<ul>
+  <li>氏名・住所・メールアドレス等の個人情報の収集</li>
+  <li>利用状況の記録、アクセス解析、クラッシュレポートの送信</li>
+  <li>広告の表示、広告識別子の取得</li>
+  <li>アカウント登録、ログイン</li>
+</ul>
+
+<h3>2. 端末内に保存されるもの</h3>
+<p>本アプリが端末内に書き込むのは、次のものだけです。いずれも利用者の端末から外へ出ません。</p>
+<ul>
+  <li><strong>利用者が保存を指示したファイル</strong>（プロジェクトの <code>.cwrebar</code>、加工表・切断計画の CSV、印刷物の PDF）。保存先は利用者が選びます。</li>
+  <li><strong>アプリの設定</strong>（ウィンドウの位置と大きさ、仕切りの位置、表示言語、印刷とラベル用紙の設定、試用期間の案内を出した段階）。
+      <code>%APPDATA%\CutwiseRebar\CutwiseRebar.ini</code> に保存します。</li>
+  <li><strong>利用者が保存した自社プリセット</strong>（径・曲げ半径・控除・定尺などの値）。
+      <code>%APPDATA%\CutwiseRebar\presets\</code> に保存します。</li>
+</ul>
+<p>Microsoft Store 版では、Windows がこれらの設定の置き場所をアプリ専用のフォルダーへ置き換えることがあります（Windows の仕組みによるもので、中身は同じです）。</p>
+
+<h3>3. 利用者が開くファイル</h3>
+<p>本アプリは、利用者が入力した形状・寸法・本数から切断長・重量・切断計画を計算するツールです。
+開くファイルは、利用者が Windows の［開く］の画面で選んだ（またはエクスプローラーで開いた）本アプリ自身のプロジェクト（<code>.cwrebar</code>）と、
+アプリに同梱した規格・形状のデータ、利用者が保存した自社プリセットだけです。図面や他のソフトのデータを取り込む機能は持ちません。</p>
+
+<h3>4. ネットワーク・オンラインサービス</h3>
+<p>本アプリはネットワーク通信機能を持ちません。パッケージが要求する機能も
+<code>runFullTrust</code>（Win32 デスクトップ アプリに必須）のみです。次の 3 つは、いずれも Windows・
+Microsoft Store・利用者のブラウザーが行うもので、本アプリから利用者の情報を送ることはありません。</p>
+<ul>
+  <li><strong>ライセンスの確認</strong>：Microsoft Store から入れたときだけ、起動後に一度、
+      Windows の Store サービスが持っている本アプリ自身のライセンス（試用版かどうか・残り日数）を読みます。
+      購入の画面は Microsoft Store が表示します。</li>
+  <li><strong>［ヘルプ］→［Cutwise シリーズのアプリ］</strong>：選んだときだけ、姉妹アプリ
+      （Cutwise 1D・Steel・2D）の Microsoft Store のページを Store アプリ（開けなければブラウザー）で開きます。
+      どこから見に来たかを Microsoft Store の集計で数えるため、開く先の URL に <code>cid=rebarapp</code> という目印を付けます。
+      目印はこのアプリから来たことを示すだけで、利用者を特定する情報は含みません。</li>
+  <li><strong>［ヘルプ］→［G-Works のサイト］</strong>：選んだときだけ、G-Works の製品サイト
+      （<code>https://gworks-site.g-works-902.workers.dev/</code>）を既定のブラウザーで開きます。</li>
+</ul>
+<p>これらのページを表示したあとの扱いは、Microsoft およびサイトのプライバシーに関する方針によります。
+起動時に勧めたり、自動で開いたりすることはありません。</p>
+
+<h3>5. 第三者への提供</h3>
+<p>提供する情報がないため、第三者への提供もありません。</p>
+
+<h3>6. 印刷・PDF について</h3>
+<p>印刷は Windows の印刷機能（利用者が選んだプリンター ドライバー）が行います。
+［PDF に保存］は Windows に付属の「Microsoft Print to PDF」で利用者が選んだ場所に PDF を作り、既定のアプリで開きます。
+本アプリがこれらの内容を保持したり送信したりすることはありません。</p>
+
+<h3>7. データの保存期間と削除</h3>
+<p>設定と自社プリセットは利用者が削除するまで端末に残ります。
+<code>%APPDATA%\CutwiseRebar\</code> フォルダーを削除すれば消えます。
+アプリをアンインストールしても、利用者が保存したプロジェクト・CSV・PDF は残ります。</p>
+
+<h3>8. セキュリティ</h3>
+<p>本アプリ自身は情報を送信しないため、本アプリによる通信経路上の漏えいは発生しません。
+端末内のファイルの保護は、Windows のアクセス権と利用者の管理に依ります。</p>
+
+<h3>9. 子どものプライバシー</h3>
+<p>本アプリは業務用のツールであり、子どもを対象としていません。
+いかなる年齢の利用者からも情報を収集しません。</p>
+
+<h3>10. 本ポリシーの変更</h3>
+<p>本ポリシーは必要に応じて改定することがあります。
+最新版は <code>https://g-works902.github.io/cutwiserebar/</code> に掲載します。</p>
+
+<h3>11. お問い合わせ</h3>
+<p>本ポリシーや本アプリに関するお問い合わせ先：g.works.902@gmail.com</p>
+</div>
+
+<div class="card" lang="en">
+<h2>English</h2>
+
+<h3>Introduction</h3>
+<p>Cutwise Rebar ("the App") is a Windows desktop application published by G-Works.
+This policy explains how the App handles your information.</p>
+<div class="note">
+The App itself makes no network connections.
+It does not collect or transmit any information about you, and it never contacts
+a server of its own (see section 4 for the Microsoft Store licence check and for
+the Store pages and website it opens only when you choose them).
+</div>
+
+<h3>1. Information we collect</h3>
+<p>The App collects no personal information. It does not:</p>
+<ul>
+  <li>collect names, addresses, e-mail addresses or other personal data</li>
+  <li>record usage, run analytics, or send crash reports</li>
+  <li>display advertising or read advertising identifiers</li>
+  <li>require an account or sign-in</li>
+</ul>
+
+<h3>2. What is stored on your device</h3>
+<p>The App writes only the following, and none of it leaves your device.</p>
+<ul>
+  <li><strong>Files you ask it to save</strong>: projects (<code>.cwrebar</code>), CSV exports of the schedule and
+      cutting plan, and PDF printouts. You choose where they go.</li>
+  <li><strong>Application settings</strong>: window position and size, splitter positions, interface language,
+      print and label-sheet settings, and which trial reminder has been shown. Stored in
+      <code>%APPDATA%\CutwiseRebar\CutwiseRebar.ini</code>.</li>
+  <li><strong>Presets you save</strong> (bar sizes, bend radii, deductions, stock lengths and so on), in
+      <code>%APPDATA%\CutwiseRebar\presets\</code>.</li>
+</ul>
+<p>In the Microsoft Store version, Windows may keep these settings in a folder private to the App instead
+(this is how Windows handles Store apps; the contents are the same).</p>
+
+<h3>3. Files you open</h3>
+<p>The App calculates cut lengths, weights and cutting plans from the shapes, dimensions and quantities you
+enter. The only files it opens are its own projects (<code>.cwrebar</code>) that you pick in the standard Windows
+open dialog or open from File Explorer, the standard and shape data shipped with the App, and presets you
+saved. It cannot import drawings or data from other software.</p>
+
+<h3>4. Network and online services</h3>
+<p>The App has no networking features, and its package requests only the <code>runFullTrust</code>
+capability (required for a Win32 desktop app). The following three are done by Windows, the Microsoft Store
+or your browser; the App sends no information about you.</p>
+<ul>
+  <li><strong>Licence check</strong>: only when installed from the Microsoft Store, the App reads its own
+      licence (whether it is a trial and how many days remain) once after start-up from the Windows Store
+      service. The purchase dialog is shown by the Microsoft Store.</li>
+  <li><strong>Help &rarr; Cutwise series apps</strong>: only when you choose one, the Microsoft Store page of
+      that app (Cutwise 1D, Steel or 2D) opens in the Store app, or in your browser if the Store app cannot
+      open it. The link carries the tag <code>cid=rebarapp</code> so that Microsoft Store statistics can count
+      visits from this App; it identifies the App, not you.</li>
+  <li><strong>Help &rarr; G-Works website</strong>: only when you choose it, our product website
+      (<code>https://gworks-site.g-works-902.workers.dev/</code>) opens in your default browser.</li>
+</ul>
+<p>Once these pages are open, Microsoft's and the website's own privacy policies apply.
+The App never suggests them at start-up or opens them by itself.</p>
+
+<h3>5. Sharing with third parties</h3>
+<p>Since the App collects nothing, nothing is shared with third parties.</p>
+
+<h3>6. Printing and PDF</h3>
+<p>Printing is done by Windows and the printer driver you choose. <em>Save as PDF</em> uses Windows'
+built-in "Microsoft Print to PDF" to write a PDF where you choose and then opens it in your default app.
+The App does not keep or transmit what is printed.</p>
+
+<h3>7. Retention and deletion</h3>
+<p>Settings and presets stay on your device until you delete them; deleting the
+<code>%APPDATA%\CutwiseRebar\</code> folder removes them. Uninstalling the App leaves the projects,
+CSV and PDF files you saved.</p>
+
+<h3>8. Security</h3>
+<p>Because the App transmits nothing, there is no exposure in transit caused by the App.
+Files on your device are protected by Windows permissions and your own management.</p>
+
+<h3>9. Children's privacy</h3>
+<p>The App is a professional tool and is not directed at children.
+It collects no information from users of any age.</p>
+
+<h3>10. Changes to this policy</h3>
+<p>This policy may be updated when needed. The latest version is published at
+<code>https://g-works902.github.io/cutwiserebar/</code>.</p>
+
+<h3>11. Contact</h3>
+<p>Questions about this policy or the App: g.works.902@gmail.com</p>
+</div>
+
+<footer>&copy; 2026 G-Works</footer>
+
+</div>
+</body>
+</html>

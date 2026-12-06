@@ -44,7 +44,7 @@
 <header>
   <div class="inner">
     <h1>Cutwise Rebar &mdash; プライバシーポリシー / Privacy Policy</h1>
-    <div class="sub">最終更新 / Last updated: 2026-11-14</div>
+    <div class="sub">最終更新 / Last updated: 2026-12-06</div>
   </div>
 </header>
 
@@ -75,6 +75,8 @@
 <p>本アプリが端末内に書き込むのは、次のものだけです。いずれも利用者の端末から外へ出ません。</p>
 <ul>
   <li><strong>利用者が保存を指示したファイル</strong>（プロジェクトの <code>.cwrebar</code>、加工表・切断計画の CSV、印刷物の PDF）。保存先は利用者が選びます。</li>
+  <li><strong>AI 連携で書き出したプロジェクト</strong>（利用者が AI アシスタントを通じて頼んだときだけ。
+      <code>ドキュメント\Cutwise Rebar</code>。3b. を参照）。</li>
   <li><strong>アプリの設定</strong>（ウィンドウの位置と大きさ、仕切りの位置、表示言語、印刷とラベル用紙の設定、試用期間の案内を出した段階）。
       <code>%APPDATA%\CutwiseRebar\CutwiseRebar.ini</code> に保存します。</li>
   <li><strong>利用者が保存した自社プリセット</strong>（径・曲げ半径・控除・定尺などの値）。
@@ -85,7 +87,14 @@
 <h3>3. 利用者が開くファイル</h3>
 <p>本アプリは、利用者が入力した形状・寸法・本数から切断長・重量・切断計画を計算するツールです。
 開くファイルは、利用者が Windows の［開く］の画面で選んだ（またはエクスプローラーで開いた）本アプリ自身のプロジェクト（<code>.cwrebar</code>）と、
-アプリに同梱した規格・形状のデータ、利用者が保存した自社プリセットだけです。図面や他のソフトのデータを取り込む機能は持ちません。</p>
+アプリに同梱した規格・形状のデータ、利用者が保存した自社プリセット、
+利用者が［CSV からバーマークを取り込む］（1.1 以降）で選んだ加工表の CSV だけです。CSV からは部材・バーマーク・径・形状・寸法・本数・備考を読み、
+開いているプロジェクトに足します（利用者の確認の後）。図面や CAD のデータを取り込む機能は持ちません。</p>
+
+<h3>3b. AI 連携（MCP）</h3>
+<p>本アプリ（1.1 以降）には、AI アシスタント（Claude Desktop など）から切断長・加工表・切断計画の計算を使うための補助プログラム（cutwise-rebar-mcp.exe）が含まれます。このプログラムは、利用者が自分で AI アシスタントに登録したときだけ、その AI アシスタントによって同じパソコンの中で起動されます。このプログラム自身はインターネットに接続せず、G-Works を含む外部に何も送信しません。</p>
+<p>このプログラムは、AI アシスタントが渡した入力（部材名・バーマーク・径・形状コード・寸法・本数・定尺・在庫の端材・計算の設定など）と、アプリに同梱した規格・形状のデータ、利用者が保存した自社プリセットで計算し、その結果を同じパソコンの中でその AI アシスタントに返します。AI への答えの言葉を画面と同じにするため、本アプリの設定（<code>CutwiseRebar.ini</code> の表示言語）を<strong>読み取ります</strong>（書き換えません）。利用者が AI アシスタントを通じて場所を指定したときだけ、その <code>.cwrebar</code> または加工表の CSV を読み、頼んだときだけプロジェクト（<code>.cwrebar</code>）を <code>ドキュメント\Cutwise Rebar</code> に書き出します（同じ名前のファイルは上書きしません）。<strong>AI アシスタントは、利用者とのやり取りや受け取った結果（読ませたファイルの中身を含む）をその提供元（Claude の場合は Anthropic、ChatGPT の場合は OpenAI、Gemini の場合は Google）のサーバーへ送ることがあり、その情報はその提供元の定めに従って扱われます。</strong>G-Works はその情報を受け取りません。AI アシスタントに何を渡すかは、利用者（会社）の判断によります。</p>
+<p>このプログラムも、本アプリと同じく Microsoft Store のこのアプリ自身のライセンス（試用期間）を Windows の Store サービスから読み取ります。こちらから何かを送ることはありません。</p>
 
 <h3>4. ネットワーク・オンラインサービス</h3>
 <p>本アプリはネットワーク通信機能を持ちません。パッケージが要求する機能も
@@ -161,6 +170,8 @@ the Store pages and website it opens only when you choose them).
 <ul>
   <li><strong>Files you ask it to save</strong>: projects (<code>.cwrebar</code>), CSV exports of the schedule and
       cutting plan, and PDF printouts. You choose where they go.</li>
+  <li><strong>Projects written through the AI connection</strong> (only when you ask through an AI assistant;
+      <code>Documents\Cutwise Rebar</code>; see 3b).</li>
   <li><strong>Application settings</strong>: window position and size, splitter positions, interface language,
       print and label-sheet settings, and which trial reminder has been shown. Stored in
       <code>%APPDATA%\CutwiseRebar\CutwiseRebar.ini</code>.</li>
@@ -173,8 +184,15 @@ the Store pages and website it opens only when you choose them).
 <h3>3. Files you open</h3>
 <p>The App calculates cut lengths, weights and cutting plans from the shapes, dimensions and quantities you
 enter. The only files it opens are its own projects (<code>.cwrebar</code>) that you pick in the standard Windows
-open dialog or open from File Explorer, the standard and shape data shipped with the App, and presets you
-saved. It cannot import drawings or data from other software.</p>
+open dialog or open from File Explorer, the standard and shape data shipped with the App, presets you
+saved, and a bar bending schedule CSV you pick with File &gt; Import bar marks from CSV (from version 1.1).
+From the CSV it reads members, bar marks, sizes, shape codes, dimensions, quantities and remarks, and adds
+them to the open project after you confirm. It cannot import drawings or CAD data.</p>
+
+<h3>3b. AI connection (MCP)</h3>
+<p>From version 1.1 the App includes a helper program (cutwise-rebar-mcp.exe) that lets AI assistants such as Claude Desktop calculate cut lengths, schedules and cutting plans. It runs only when you register it in an AI assistant yourself, started by that assistant on the same PC. The helper itself does not connect to the internet and sends nothing to anyone, G-Works included.</p>
+<p>The helper calculates with the input the AI assistant passes in (member names, bar marks, sizes, shape codes, dimensions, quantities, stock lengths, offcuts in stock, calculation settings ...), the standard and shape data shipped with the App and the presets you saved, and returns the result to that assistant on the same PC. To answer in the same language as the App, it <strong>reads</strong> (never changes) the App's settings (the interface language in <code>CutwiseRebar.ini</code>). Only when you give a path through the AI assistant does it read that <code>.cwrebar</code> file or bar bending schedule CSV, and only when you ask does it write a project (<code>.cwrebar</code>) into <code>Documents\Cutwise Rebar</code> (never overwriting a file). <strong>The AI assistant may send your conversation and the results it receives (including the content of files you had it read) to its provider's servers (Anthropic for Claude, OpenAI for ChatGPT, Google for Gemini), where they are handled under that provider's terms.</strong> G-Works receives none of it. What to give an AI assistant is your (your company's) decision.</p>
+<p>Like the App, the helper reads this app's own Microsoft Store licence (the trial period) from the Windows Store service. It sends nothing.</p>
 
 <h3>4. Network and online services</h3>
 <p>The App has no networking features, and its package requests only the <code>runFullTrust</code>
